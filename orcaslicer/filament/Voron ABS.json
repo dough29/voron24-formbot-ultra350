@@ -1,0 +1,77 @@
+{
+	"from": "User",
+	"name": "Voron ABS",
+	"version": "2.5.3.0",
+	"filament_settings_id": [
+		"Voron ABS"
+	],
+	"filament_type": [
+		"ABS"
+	],
+	"filament_vendor": [
+		"Generic"
+	],
+	"filament_diameter": [
+		"1.75"
+	],
+	"filament_flow_ratio": [
+		"0.95"
+	],
+	"filament_cost": [
+		"25"
+	],
+	"nozzle_temperature": [
+		"255"
+	],
+	"nozzle_temperature_initial_layer": [
+		"260"
+	],
+	"nozzle_temperature_range_low": [
+		"240"
+	],
+	"nozzle_temperature_range_high": [
+		"270"
+	],
+	"filament_max_volumetric_speed": [
+		"14"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"pressure_advance": [
+		"0.04"
+	],
+	"fan_min_speed": [
+		"0"
+	],
+	"fan_max_speed": [
+		"20"
+	],
+	"close_fan_the_first_x_layers": [
+		"3"
+	],
+	"cool_plate_temp": [
+		"100"
+	],
+	"cool_plate_temp_initial_layer": [
+		"100"
+	],
+	"eng_plate_temp": [
+		"100"
+	],
+	"eng_plate_temp_initial_layer": [
+		"100"
+	],
+	"hot_plate_temp": [
+		"100"
+	],
+	"hot_plate_temp_initial_layer": [
+		"100"
+	],
+	"textured_plate_temp": [
+		"100"
+	],
+	"textured_plate_temp_initial_layer": [
+		"100"
+	]
+}

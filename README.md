@@ -26,8 +26,8 @@ Logiciel : Klipper v0.13.0, Moonraker 0.10.0, Mainsail, image BTT CB1 (Debian).
 - [x] Cartographer (scan), mesh 20x20 à chaud (100 °C), mesh adaptatif dans `PRINT_START`
 - [x] Plateau chauffant + PID, PID de la buse
 - [x] Ventilateurs, Nevermore, exhaust, LED d'état
-- [x] Input shaper (MZV, X 54,6 Hz, Y 40 Hz)
-- [ ] Profils OrcaSlicer
+- [x] Input shaper (MZV, X 56 Hz, Y 42 Hz)
+- [x] Profils OrcaSlicer (`orcaslicer/`)
 - [ ] Impression test
 
 ## Utiliser cette config
