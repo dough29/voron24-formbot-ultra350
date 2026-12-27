@@ -18,7 +18,7 @@ Le dépôt sert de journal des évolutions : un commit par changement significat
 | Filtre / extraction | Nevermore, extraction arrière, 2 ventilateurs d'électronique |
 | LED | Stealthburner (3 LED), 2 bandeaux châssis (36 LED) |
 
-Logiciel : Klipper v0.13.0, Moonraker 0.10.0, Mainsail, image BTT CB1 (Debian).
+Logiciel : Klipper 0.14 (hôte ; firmwares des 3 MCU restés en 0.13), Moonraker 0.11.0, Mainsail, image BTT CB1 (Debian).
 
 ## État
 
@@ -26,9 +26,25 @@ Logiciel : Klipper v0.13.0, Moonraker 0.10.0, Mainsail, image BTT CB1 (Debian).
 - [x] Cartographer (scan), mesh 20x20 à chaud (100 °C), mesh adaptatif dans `PRINT_START`
 - [x] Plateau chauffant + PID, PID de la buse
 - [x] Ventilateurs, Nevermore, exhaust, LED d'état
-- [x] Input shaper (MZV, X 56 Hz, Y 42 Hz)
+- [x] Input shaper (MZV, X 54,2 Hz, Y 40,4 Hz)
 - [x] Profils OrcaSlicer (`orcaslicer/`)
-- [ ] Impression test
+- [x] Calibration PETG et cube de calibration (29,95 x 29,97 x 30,00 mm)
+- [x] Parking de fin d'impression (Z+20, X175 Y350)
+- [ ] Accélérations 4500 mm/s² et débit 14 mm³/s (à tester)
+- [ ] Nettoyage de buse (brosse), Cartographer en mode touch
+
+## Calibration PETG (eSUN noir, séché)
+
+| Réglage | Valeur |
+|---|---|
+| Buse / plateau | 240 °C / 80 °C |
+| Ratio de débit | 0,857 |
+| Pressure advance | 0,072 |
+| Rétraction | 1 mm à 40 mm/s, z_hop 0,2 |
+| Décalage Z 1re couche (`ZOFF`) | +0,25 |
+
+Un PETG humide donne des fils quelle que soit la rétraction : séchez la bobine avant de calibrer.
+Ces valeurs dépendent de la machine et de la bobine.
 
 ## Utiliser cette config
 

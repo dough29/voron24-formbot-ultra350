@@ -15,7 +15,7 @@
 		"1.75"
 	],
 	"filament_flow_ratio": [
-		"0.96"
+		"0.857"
 	],
 	"filament_cost": [
 		"25"
@@ -33,13 +33,13 @@
 		"260"
 	],
 	"filament_max_volumetric_speed": [
-		"12"
+		"14"
 	],
 	"enable_pressure_advance": [
 		"1"
 	],
 	"pressure_advance": [
-		"0.05"
+		"0.072"
 	],
 	"fan_min_speed": [
 		"30"

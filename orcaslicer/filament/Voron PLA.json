@@ -21,10 +21,10 @@
 		"25"
 	],
 	"nozzle_temperature": [
-		"215"
+		"220"
 	],
 	"nozzle_temperature_initial_layer": [
-		"220"
+		"225"
 	],
 	"nozzle_temperature_range_low": [
 		"190"
@@ -33,7 +33,7 @@
 		"230"
 	],
 	"filament_max_volumetric_speed": [
-		"18"
+		"12"
 	],
 	"enable_pressure_advance": [
 		"1"
